@@ -4,11 +4,11 @@ Welcome to the readinglist wiki!
 
 Non-tech
 
-[Multilingual](http://www.npr.org/2016/03/21/471316384/studies-suggest-multilingual-exposure-boosts-childrens-communication-skills)
+[NPR -- Being Multilingual](http://www.npr.org/2016/03/21/471316384/studies-suggest-multilingual-exposure-boosts-childrens-communication-skills)
 
-[Pakistani Park](http://www.npr.org/sections/goatsandsoda/2016/02/23/467818590/teasing-a-girl-at-a-pakistani-park-could-get-you-whacked-with-a-stick)
+[NPR -- Pakistani Park](http://www.npr.org/sections/goatsandsoda/2016/02/23/467818590/teasing-a-girl-at-a-pakistani-park-could-get-you-whacked-with-a-stick)
 
-[Smiling](http://www.npr.org/sections/goatsandsoda/2016/04/09/473433505/why-telling-a-woman-to-smile-makes-her-want-to-scream)
+[NPR -- Smiling](http://www.npr.org/sections/goatsandsoda/2016/04/09/473433505/why-telling-a-woman-to-smile-makes-her-want-to-scream)
 
 [Powerpuff Girls]
 
